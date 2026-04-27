@@ -2,7 +2,8 @@
     "username": "nikee",
     "money": "30",
     "ingredients": {
-        
+        "beef": 0,
+        "butter": 0
     },
     "food": {
         
